@@ -8,6 +8,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0005-longest-palindromic-substring) |
 | [0088-merge-sorted-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0125-valid-palindrome) |
 | [0832-flipping-an-image](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0832-flipping-an-image) |
 | [0977-squares-of-a-sorted-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1768-merge-strings-alternately) |
@@ -23,6 +24,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [0006-zigzag-conversion](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0020-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0125-valid-palindrome) |
 | [0383-ransom-note](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0383-ransom-note) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0921-minimum-add-to-make-parentheses-valid) |
