@@ -17,6 +17,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [2396-strictly-palindromic-number](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2396-strictly-palindromic-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3794-reverse-string-prefix](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3794-reverse-string-prefix](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
