@@ -61,6 +61,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [2396-strictly-palindromic-number](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2396-strictly-palindromic-number) |
 | [2769-find-the-maximum-achievable-number](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2769-find-the-maximum-achievable-number) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3783-mirror-distance-of-an-integer](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3783-mirror-distance-of-an-integer) |
 ## Matrix
 |  |
@@ -153,6 +155,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1221-split-a-string-in-balanced-strings) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -169,6 +172,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [0977-squares-of-a-sorted-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0977-squares-of-a-sorted-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Indexed Tree
 |  |
 | ------- |
