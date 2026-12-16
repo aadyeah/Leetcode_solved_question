@@ -185,11 +185,13 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0021-merge-two-sorted-lists) |
 | [0342-power-of-four](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0342-power-of-four) |
 ## Linked List
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0021-merge-two-sorted-lists) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Prefix Sum
 |  |
