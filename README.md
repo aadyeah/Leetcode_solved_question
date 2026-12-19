@@ -13,6 +13,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [0977-squares-of-a-sorted-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1768-merge-strings-alternately) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1793-maximum-score-of-a-good-subarray) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2396-strictly-palindromic-number](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2396-strictly-palindromic-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -33,6 +34,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [1221-split-a-string-in-balanced-strings](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1768-merge-strings-alternately](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3541-find-most-frequent-vowel-and-consonant) |
@@ -51,6 +53,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2373-largest-local-values-in-a-matrix) |
