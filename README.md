@@ -38,6 +38,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3794-reverse-string-prefix](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
@@ -99,6 +100,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -114,6 +116,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [1221-split-a-string-in-balanced-strings](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2960-count-tested-devices-after-test-operations](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2960-count-tested-devices-after-test-operations) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Database
 |  |
 | ------- |
@@ -157,6 +160,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/aadyeah/Leetcode_solved_question/tree/master/1221-split-a-string-in-balanced-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
@@ -174,6 +178,7 @@ A collection of edge cases, time limits exceeded, and the eventual green checkma
 | [0088-merge-sorted-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/aadyeah/Leetcode_solved_question/tree/master/0977-squares-of-a-sorted-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/aadyeah/Leetcode_solved_question/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aadyeah/Leetcode_solved_question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Indexed Tree
